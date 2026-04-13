@@ -1,0 +1,131 @@
+{
+    "version": "1.0",
+    "file_records": [
+        {
+            "source_url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/DigitalTwin/Assets/Warehouse/Equipment/Carts/ShelfUtilityCart_A/ShelfUtilityCart_A02_01.usd",
+            "source_hash": "0d4b7df119f2ad1027cda2bba540ba8e5d8ab565",
+            "target_url": "./ShelfUtilityCart_A02_01.usd",
+            "target_hash": "684922b9d7fbf801be9eeea4756d53ff0ff15881"
+        },
+        {
+            "source_url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/DigitalTwin/Materials/Base/Metals/Metal_Glossy_A.mdl",
+            "source_hash": "659dfc4fcfbc08ee7020618e0adb88f2adda7d46",
+            "target_url": "./Materials/Base/Metals/Metal_Glossy_A.mdl",
+            "target_hash": "1ae53cd44fb7a8db9f4e2c17f7f691c8f3b2a2f5"
+        },
+        {
+            "source_url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/DigitalTwin/Materials/Base/Metals/Metal_Rough_A.mdl",
+            "source_hash": "4cb6665070cebf8820425c8c66e587b491f9e113",
+            "target_url": "./Materials/Base/Metals/Metal_Rough_A.mdl",
+            "target_hash": "d696b1fd806ecd80b6dd3c17c7a99d18958919a1"
+        },
+        {
+            "source_url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/DigitalTwin/Materials/Base/Plastics/Plastic_Black_A.mdl",
+            "source_hash": "fedcc5baffe0d5a957060134c5c965e91cf90e79",
+            "target_url": "./Materials/Base/Plastics/Plastic_Black_A.mdl",
+            "target_hash": "881b172a024341839f43276c0d3ba78be7ae19c3"
+        },
+        {
+            "source_url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/DigitalTwin/Materials/Base/Plastics/Plastic_Color_Dirty_A.mdl",
+            "source_hash": "2a03f2813583a957fbd037cefee155aa2cb5f911",
+            "target_url": "./Materials/Base/Plastics/Plastic_Color_Dirty_A.mdl",
+            "target_hash": "233a73d2578c15882c83c71acb6786ed2879972e"
+        },
+        {
+            "source_url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/DigitalTwin/Materials/Base/Rubber/Rubber_Black_Glossy_A.mdl",
+            "source_hash": "02dd2afdffffe74801b83385397474fbc0afd206",
+            "target_url": "./Materials/Base/Rubber/Rubber_Black_Glossy_A.mdl",
+            "target_hash": "fed3d922843f2d435653fcf34c96783fe1b61b52"
+        },
+        {
+            "source_url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/DigitalTwin/Materials/Base/Rubber/Textures/T_Rubber_Black_Glossy_A_Albedo.png",
+            "source_hash": "6fbd47b14260b732d58a227aa6e6e70d403fcc4c",
+            "target_url": "./Materials/Base/Rubber/Textures/T_Rubber_Black_Glossy_A_Albedo.png",
+            "target_hash": "bee8c34e420fcb94b062aac6fd258fa7ae081c1f"
+        },
+        {
+            "source_url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/DigitalTwin/Materials/Base/Metals/Textures/T_Metal_Glossy_A_Albedo.png",
+            "source_hash": "9e0c6232c38f63605279afb74830a8b8f01f16c7",
+            "target_url": "./Materials/Base/Metals/Textures/T_Metal_Glossy_A_Albedo.png",
+            "target_hash": "7978959b438e4297bd780668c4e9c30e7fef121d"
+        },
+        {
+            "source_url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/DigitalTwin/Materials/Base/Metals/Textures/T_Metal_Rough_A_Albedo.png",
+            "source_hash": "050e8293e7907eb0b36d356f5c078be18b1349f9",
+            "target_url": "./Materials/Base/Metals/Textures/T_Metal_Rough_A_Albedo.png",
+            "target_hash": "4674e3146d4273e097eeebde85ca1856be1d8e40"
+        },
+        {
+            "source_url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/DigitalTwin/Materials/Base/Plastics/Textures/T_Plastic_Black_A_Albedo.png",
+            "source_hash": "1dff85ff4cff0e77da5aea71098cccd3f2c1cc29",
+            "target_url": "./Materials/Base/Plastics/Textures/T_Plastic_Black_A_Albedo.png",
+            "target_hash": "0ca3447ebed66add463f8f3c9c5e93b7d12879f3"
+        },
+        {
+            "source_url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/DigitalTwin/Materials/Base/Plastics/Textures/T_Plastic_Color_Dirty_A_Albedo.png",
+            "source_hash": "4ab33aa03930ed60174fb27848bb1566133eead5",
+            "target_url": "./Materials/Base/Plastics/Textures/T_Plastic_Color_Dirty_A_Albedo.png",
+            "target_hash": "20de8770dd298cd9fad0383750a04b64b081a7b5"
+        },
+        {
+            "source_url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/DigitalTwin/Materials/Base/Rubber/Textures/T_Rubber_Black_Glossy_A_ORM.png",
+            "source_hash": "f1673c05ced7c5fb943f43d76acfc95fffc12f46",
+            "target_url": "./Materials/Base/Rubber/Textures/T_Rubber_Black_Glossy_A_ORM.png",
+            "target_hash": "2e5fbf362770bfd7220424f59e6032f2cebc99b5"
+        },
+        {
+            "source_url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/DigitalTwin/Materials/Base/Metals/Textures/T_Metal_Glossy_A_Normal.png",
+            "source_hash": "bfe14465d8beac2cbcaa207ded632484d5256b9c",
+            "target_url": "./Materials/Base/Metals/Textures/T_Metal_Glossy_A_Normal.png",
+            "target_hash": "2ae4ca076ea39f473c20a692b488512a99df77bf"
+        },
+        {
+            "source_url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/DigitalTwin/Materials/Base/Metals/Textures/T_Metal_Rough_A_Normal.png",
+            "source_hash": "e682a45f19785a2dc67b529a86ae611ca27f6bfe",
+            "target_url": "./Materials/Base/Metals/Textures/T_Metal_Rough_A_Normal.png",
+            "target_hash": "41187f91515c04a7304c35f922ea9feb00e74ae0"
+        },
+        {
+            "source_url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/DigitalTwin/Materials/Base/Plastics/Textures/T_Plastic_Black_A_ORM.png",
+            "source_hash": "0f85a3daf8dbf3ca207b12a7c0c28166a063aaf7",
+            "target_url": "./Materials/Base/Plastics/Textures/T_Plastic_Black_A_ORM.png",
+            "target_hash": "24f076ee5a496cacd6e53f20700d73c2400a4f8e"
+        },
+        {
+            "source_url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/DigitalTwin/Materials/Base/Plastics/Textures/T_Plastic_Color_Dirty_A_ORM.png",
+            "source_hash": "26853d97ae2b07942e9aa76f5ca40b93a9046627",
+            "target_url": "./Materials/Base/Plastics/Textures/T_Plastic_Color_Dirty_A_ORM.png",
+            "target_hash": "f646008c04d4f188b78e407cd53f2c165894ab6c"
+        },
+        {
+            "source_url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/DigitalTwin/Materials/Base/Rubber/Textures/T_Rubber_Black_Glossy_A_Normal.png",
+            "source_hash": "d53b458e8a0fa380ae51416094c009b767d8b66b",
+            "target_url": "./Materials/Base/Rubber/Textures/T_Rubber_Black_Glossy_A_Normal.png",
+            "target_hash": "0b9a40af6a8c5939d3a0483349c0a96fefe9425e"
+        },
+        {
+            "source_url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/DigitalTwin/Materials/Base/Metals/Textures/T_Metal_Glossy_A_ORM.png",
+            "source_hash": "1fbffe3c4e30386b3f6b156042ae09e42554746f",
+            "target_url": "./Materials/Base/Metals/Textures/T_Metal_Glossy_A_ORM.png",
+            "target_hash": "2c316391e9d371f6a7906256ec8d75f8968d08cf"
+        },
+        {
+            "source_url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/DigitalTwin/Materials/Base/Metals/Textures/T_Metal_Rough_A_ORM.png",
+            "source_hash": "3c6e6ed986b42269f5afde64ff56e572d6a6cfaf",
+            "target_url": "./Materials/Base/Metals/Textures/T_Metal_Rough_A_ORM.png",
+            "target_hash": "606004794eebc6f2a39bb29350de2caf4f84f66a"
+        },
+        {
+            "source_url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/DigitalTwin/Materials/Base/Plastics/Textures/T_Plastic_Black_A_Normal.png",
+            "source_hash": "22432ac3b617eb36b5ee214ffbc61cec70e64665",
+            "target_url": "./Materials/Base/Plastics/Textures/T_Plastic_Black_A_Normal.png",
+            "target_hash": "464682c049e26bc0ffd495524e0c39c75cca9c4e"
+        },
+        {
+            "source_url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/DigitalTwin/Materials/Base/Plastics/Textures/T_Plastic_Color_Dirty_A_Normal.png",
+            "source_hash": "07ff810180d20ac5cb5fa50a0729fb12c4b566c8",
+            "target_url": "./Materials/Base/Plastics/Textures/T_Plastic_Color_Dirty_A_Normal.png",
+            "target_hash": "80682e201b0c10dc4fdc02641b34fd72fcfd75b9"
+        }
+    ]
+}
